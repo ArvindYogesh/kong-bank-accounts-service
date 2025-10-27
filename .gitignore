@@ -56,3 +56,38 @@ ENV/
 .Trashes
 ehthumbs.db
 Thumbs.db
+
+# Local .terraform directories
+**/.terraform/*
+!.terraform/modules/
+
+# Terraform variable override files
+
+
+# Terraform plan files
+*.tfplan
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+
+# Crash log files
+crash.log
+
+# Ignore any .terraform.lock.hcl files, which may contain sensitive information
+.terraform.lock.hcl
+
+# Ignore editor specific files
+.idea/
+*.swp
+*.swo
+*.bak
+*~
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
+
+# Ignore logs
+*.log
+terraform.tfvars

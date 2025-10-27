@@ -9,7 +9,7 @@ WORKDIR /app
 
 # Copy project files needed for installation
 COPY pyproject.toml ./
-COPY poetry.lock ./
+#COPY poetry.lock ./
 COPY README.md ./
 
 # Use Poetry to install dependencies without installing the project itself
